@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Link external CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>💸 Expense Dashboard</h1>
+
+    <h2>➕ Add Expense</h2>
+
+    <div class="add-form">
+
+        <input type="number" id="amountInput" placeholder="Amount">
+
+        <input type="text" id="noteInput" placeholder="Note">
+
+        <select id="categoryInput">
+            <option value="Food">Food</option>
+            <option value="Transport">Transport</option>
+            <option value="Shopping">Shopping</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <button onclick="addExpense()">Add</button>
+
+    </div>
+
+    <h2>📋 All Expenses</h2>
+
+    <!-- Total -->
+    <div class="card total" id="total">
+        Total: Loading...
+    </div>
+
+    <!-- Category Breakdown -->
+    <h2>📊 Category Breakdown</h2>
+    <div id="categories"></div>
+
+    <h2>📊 Expense Chart</h2>
+    <canvas id="expenseChart"></canvas>
+
+    <!-- Expense List -->
+    <h2>📋 All Expenses</h2>
+    <div id="expenses"></div>
+
+    <div class="filters">
+
+    <!-- Category Filter -->
+    <select id="categoryFilter">
+        <option value="All">All Categories</option>
+        <option value="Food">Food</option>
+        <option value="Transport">Transport</option>
+        <option value="Shopping">Shopping</option>
+        <option value="Other">Other</option>
+    </select>
+
+    <!-- Search -->
+    <input type="text" id="searchInput" placeholder="Search expense...">
+
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
