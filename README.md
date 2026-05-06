@@ -51,6 +51,7 @@ The app automatically categorizes expenses using rule-based parsing.
 
 * Filter by category
 * Search expenses by keyword
+* Filter expenses by date
 
 ## ✏️ Full CRUD Operations
 
@@ -274,8 +275,6 @@ PUT /expense/:id
 
 # 🔮 Future Improvements
 
-* 🌙 Dark mode
-* 📅 Date filters
 * 📈 Advanced analytics
 * 📤 CSV export
 * 🔔 Budget alerts
